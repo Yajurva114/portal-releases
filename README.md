@@ -31,4 +31,4 @@ You only need to install once.
 
 ---
 
-Questions or trouble installing? <adi@athonai.com>
+Questions or trouble installing? <yajurva114@gmail.com>
